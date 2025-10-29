@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./your to do.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <main>
+        <!-- 전체 페이지 -->
+     <div class = "page">
+    <!-- 상단 -->
+       <!-- your to do 타이틀 -->
+       <!-- 새로운 task 입력 그 옆에 추가모양 버튼 아이콘 -->
+        <div class="top-contents">
+          <h1>Your To Do</h1>
+          <div class="add-new-task">
+           <input type="text" placeholder="Add new task">
+           <button class="add-task">+</button> 
+        </div>
+     </div> 
+    
+      
+     
+    <!-- 중앙 내부 -->
+       <!-- 리스트 아이템들(this is an example of task list #1~#n ) 각각 체크박스 및 텍스트 -->
+        <div class="middle-contents">
+         <ul class="task-list">
+            <li class="task-item">
+              <input type="checkbox" id="task1">
+              <label for="task1">This is an example of task #1</label>   
+              <!-- label태그는 주로 로그인 창에 아이디 패스워드 같은 특정 명칭을 제공할때 사용, 따라서 여기서는 p태그가 적합함. -->
+              <button class="delete">×</button>
+             </li>
+            <li class="task-item">
+              <input type="checkbox" id="task2">
+              <label for="task2">This is an example of task #2</label>
+              <button class="delete">×</button>
+            </li>
+            <li class="task-item">
+              <input type="checkbox" id="task3">
+              <label for="task3">This is an example of task #3</label>
+              <button class="delete">×</button>
+            </li>
+            <li class="task-item">
+              <input type="checkbox" id="task4">
+              <label for="task4">This is an example of task #4</label>
+              <button class="delete">×</button>
+            </li>
+            <li class="task-item">
+             <input type="checkbox" id="task5">
+             <label for="task5">This is an example of task #5</label>
+             <button class="delete">×</button>
+            </li>
+          </ul>
+        </div>
+    
+    <!-- 하단  -->
+      <!-- 남은 todo 리스트 갯수 : your remaining todos -->
+      <!-- 명언 같은 거 있음  -->
+       <div class="bottom-contents">
+          <span class = "todos"> your reamining todos : (3)</span>
+          <p class="quote">"Doing what you love is the cornerstone of having abundance in your life"-Wayne Dyer</p>
+       </div>
+     </div>
+    </main>
+    
+</body>
+</html>

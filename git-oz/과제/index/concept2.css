@@ -1,0 +1,267 @@
+*{
+    margin :0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: "Noto Sans KR", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400; 
+    font-style: normal;
+}
+.page{
+    /* vw: viewport width */
+    /* vh: viewport height */
+    /* 브라우저 화면 너비의 1%가 1vw */
+    /* 브라우저 화면 높이의 1%가 1vh */
+
+    /* %는 부모요소를 기준으로 크기를 계산하는 상대 단위 */
+    /* width: % =>부모의 width 기준 */
+    /* height: % 부모의 height 기준 */
+    width: 100vw;
+    height: 100vh;
+
+    background-color: black;
+
+}
+
+/*header전체*/
+
+.header{
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    /* align items는 컨테이너의 자식(아이템)각각에 적용됨 */
+    /* Flexbox의 세로축 위치 설정 */
+    align-items: center; 
+    /* start:상단, center: 중앙, end: 하단 */
+    /* justify-content는 컨테이너 안의 아이템 전체 */
+    /* Flexbox에서는 가로축 위치 설정 */
+
+    justify-content: center;
+
+}
+
+.header_content{
+    /* width 값이 최대 1240px */
+    width: 100%;
+    max-width: 1240px;
+    height: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+    background-color: black;
+    
+
+}
+.header_content__logo{
+    height: 36px;
+}
+
+.header_content__btn {
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 4px;
+    background-color: #ff6f0f;
+    color: white;
+
+    cursor: pointer;
+}
+
+.header_content__btn :hover{
+    background-color: yellow;
+}
+
+
+
+/*main전체*/
+
+.main{
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.main__content{
+    width: 100%;
+    max-width: 1240px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: orange;
+}
+
+.main__content__banner{
+
+    display: flex;
+    align-items: center;
+
+}
+
+.main__content__banner > .text{
+    font-size: 48px;
+    font-weight: 500;
+    color: white;
+}
+
+.main__content__banner> .icons{
+
+
+}
+
+.main__content__search{
+    display: flex;
+    align-items: start;
+}
+
+.main__content__search > .dialog-btn {
+    display: flex;
+    align-items: center;
+
+    padding: 12px;
+
+    background-color: white;
+    border: none;
+    border-radius: 24px;
+
+    font-size: 16px;
+}
+
+.main_content_search > .dialog-btn > .dialog-btn__icon{
+    width: 20px;
+}
+
+.main_content_search > .search-box{
+    flex: 1;
+    padding: 14px 20px;
+    background-color: black;
+    border-radius: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 1);
+    font-size: 16px;
+    color: #999;
+   
+}
+
+.search-box__search-bar{
+    display: flex;
+    align-items: center;
+    flex: 1;
+
+    padding: 12px;
+
+    background-color: white;
+    box-sizing: border-box;
+    border: 0 solid;
+    border-radius: 24px;
+
+    font-size: 16px;
+}
+
+ 
+
+/* Footer 전체 */
+
+.footer {
+  background-color: #f8f9fa;
+  padding: 60px 20px 40px;
+}
+
+/* 상단 콘텐츠 영역 */
+.footer__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #e0e0e0; /* 구분선 */
+}
+
+.footer__content__official-channel {
+  flex: 1;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer__content__official-service {
+  display: flex;
+  flex-direction: column; /* 세로 배치 */
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer__content__official-service a {
+  color: #666;
+  font-size: 13px;
+  font-weight: normal;
+  text-decoration: none;
+}
+
+.footer__content__official-service a:hover {
+  color: #ff6f0f; /* 당근색 */
+}
+
+/* 하단 회사정보 영역 */
+.company-information {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 30px;
+}
+
+/* 회사 상세정보 */
+.company__content {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.company__content li {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.company__content span {
+  font-weight: bold;
+  color: #555;
+}
+
+/* 약관 링크 */
+.company2__information {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.company2__information li {
+  font-size: 12px;
+}
+
+.company2__information li:not(:last-child)::after {
+  content: "|";
+  margin: 0 10px;
+  color: #ddd;
+}
+
+.company2__information a {
+  color: #888;
+  text-decoration: none;
+}
+
+.company2__information a:hover {
+  color: #333;
+  text-decoration: underline;
+}

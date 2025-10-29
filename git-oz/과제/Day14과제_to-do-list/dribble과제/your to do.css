@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding: 0;
+
+    font-family: "Noto Sans KR", sans-serif;
+    font-optical-sizing: auto;
+}
+body{
+    
+    height: 100vh;
+
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.page{
+
+    
+
+    max-width: 400px;
+    padding: 0 20px;
+
+    width:  400px;
+    height: 700px;
+
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+
+    gap : 24px;
+
+    background-color: white;
+
+}
+
+.top-contents {
+    width: 100%;  /* 전체 너비 사용 */
+    padding: 0;
+    margin-top: 50px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;  /* 왼쪽 정렬! */
+}
+
+.top-contents h1 {
+    font-size: 32px;  /* 크게 */
+    font-weight: 700;  /* 볼드 */
+    margin-bottom: 20px;  /* 아래 여백 */
+    color: #333;
+}
+
+.add-new-task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.add-new-task input[type="text"] {
+    flex: 1;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    padding: 8px 0;
+    font-size: 14px;
+    background: transparent;
+}
+
+.add-task {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.middle-contents {
+    width: 100%;  /* 추가! 전체 너비 사용 */
+    margin-top: 10px;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+    margin-bottom: 12px;
+    padding: 16px;  /* 패딩 늘림 */
+    
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 20px;  /* 체크박스도 크게 */
+    height: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task-item label {
+    flex: 1;
+    cursor: pointer;
+    font-size: 14px;  
+    color: #333;
+}
+
+.delete {
+    width: 24px;
+    height: 24px;
+    border: none;
+    background: transparent;
+    font-size: 24px;  /* × 크게 */
+    color: #999;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete:hover {
+    color: #333;  /* 호버 시 진하게 */
+}
+
+.bottom-contents{
+    width: 100%;  /* 전체 너비 사용 */
+    padding: 0;
+    margin-top: 5px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+
+}
+
+.todos{
+
+    font-style: italic;
+    font-weight: 600;
+}
+
+.quote{
+
+    padding-top: 10px;
+    font-style: italic;
+    color: #999;
+
+    
+}
